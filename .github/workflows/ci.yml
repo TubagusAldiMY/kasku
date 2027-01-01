@@ -33,7 +33,7 @@ jobs:
           cache: true
           cache-dependency-path: kasku-backend/${{ matrix.service }}/go.sum
       - name: Lint (golangci-lint)
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10
         with:
           version: v2.12.2
           working-directory: kasku-backend/${{ matrix.service }}
